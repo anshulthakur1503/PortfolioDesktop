@@ -13,7 +13,8 @@ const PROJECTS = [
     description: 'An autonomous, GPU-accelerated agent that automates the extraction and analysis of global maritime threat data for real-time security intelligence. It leverages LangChain and Hugging Face to transform unstructured scraped data into actionable intelligence.',
     tech: ['Python', 'Docker', 'Hugging Face', 'LangChain', 'PostgreSQL', 'FastAPI'],
     type: 'Autonomous Agents',
-    image: 'bg-gradient-to-br from-purple-900/40 to-indigo-900/40'
+    image: 'bg-gradient-to-br from-purple-900/40 to-indigo-900/40',
+    link: 'https://github.com/anshulthakur1503/Maritime_Intel_agent'
   },
   {
     id: 'campus-ai',
@@ -23,7 +24,8 @@ const PROJECTS = [
     description: 'A full-stack automation platform architected to streamline university campus resource management. Integrated the OpenAI API with a Django layer to provide a conversational, intelligent RAG-based interface for complex administrative queries.',
     tech: ['Python', 'Django', 'React', 'OpenAI API', 'PostgreSQL', 'REST'],
     type: 'Web / LLM Integration',
-    image: 'bg-gradient-to-br from-cyan-900/40 to-blue-900/40'
+    image: 'bg-gradient-to-br from-cyan-900/40 to-blue-900/40',
+    link: 'https://github.com/anshulthakur1503/campus_ai'
   },
   {
     id: 'human-trend',
@@ -33,7 +35,8 @@ const PROJECTS = [
     description: 'A dual-stage machine learning architecture designed to analyze sequential sensor telemetry for behavioral forecasting. Specialized via Long Short-Term Memory (LSTM) networks to detect subtle anomaly patterns applicable in security environments.',
     tech: ['Python', 'Scikit-learn', 'TensorFlow/Keras', 'NumPy', 'Flask'],
     type: 'Deep Learning',
-    image: 'bg-gradient-to-br from-emerald-900/40 to-teal-900/40'
+    image: 'bg-gradient-to-br from-emerald-900/40 to-teal-900/40',
+    link: 'https://github.com/anshulthakur1503/human-activity-predictor'
   }
 ];
 
@@ -105,9 +108,9 @@ export const ProjectsApp = () => {
                 </div>
                 
                 <div className="flex gap-2 shrink-0">
-                  <button className="p-2 bg-white/5 hover:bg-white/10 rounded-md transition-colors border border-white/10 flex items-center gap-2 text-sm text-gray-300 hover:text-white">
+                  <a href={selectedProj.link} target="_blank" rel="noreferrer" className="p-2 bg-white/5 hover:bg-white/10 rounded-md transition-colors border border-white/10 flex items-center gap-2 text-sm text-gray-300 hover:text-white">
                     <Github size={16} /> Data / Source
-                  </button>
+                  </a>
                 </div>
               </div>
 
